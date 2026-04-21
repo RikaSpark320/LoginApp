@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "274039739122",
+    "project_id": "logintarea-58bef",
+    "storage_bucket": "logintarea-58bef.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274039739122:android:211d2c81d598a0e394b66b",
+        "android_client_info": {
+          "package_name": "com.example.loginapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlUv8qXqrqHAjBWE2OhJ7EXi8lmpCgbFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
